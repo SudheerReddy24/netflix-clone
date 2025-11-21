@@ -1,0 +1,211 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
+}
+html{
+    height: 100%;
+}
+body{
+    background: #000;
+    color: #fff;
+    overflow-x: hidden;
+    font-size: 16px;
+}
+.bground{
+    opacity: 0.5;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.header{
+    position: absolute;
+    top: 0;
+    margin: 25px 0 0 45px;
+    width: 100%;
+}
+.header img{
+    width: 167px;
+    height: 45px;
+}
+.form{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    background-color: rgba(0,0,0,0.75);
+    width: 450px;
+    padding: 60px;
+    border-radius: 4px;
+}
+.form h2{
+    font-size: 2rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+}
+.form-control{
+    margin-bottom: 18px;
+}
+.form-control input{
+    position: relative;
+    width: 100%;
+    height: 55px;
+    border-radius: 4px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    padding: 16px 20px 0;
+}
+.form-control input[type="password"]{
+    padding-right: 83px;
+}
+.form-control label{
+    position: absolute;
+    left: 80px;
+    transform: translateY(70%);
+    pointer-events: none;
+    color: #8c8c8c;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+}
+.form-control .SHOW{
+    position: absolute;
+    transform: translate(-65px, -23px);
+    width: 65px;
+    height: 53px;
+    background-color: transparent;
+    color: #8c8c8c;
+    font-size: 14px;
+    padding: 16px 12px;
+    display: none;
+}
+.form-control input[type="password"]:is(:focus,:valid) ~ .SHOW{
+    display: inline-block;
+}
+.form-control .SHOW:hover{
+    background-color: transparent;
+}
+.error{
+    color: #e87c03;
+    font-size: 12px;
+    padding: 5px;
+    display: none;
+}
+.form-control input:is(:focus, :valid){
+    background-color: #444;
+}
+.form-control input:is(:focus, :valid) ~ label{
+    font-size: 0.75rem;
+    padding-top: 5px;
+    transform: translateY(-1%);
+}
+.form button{
+    width: 100%;
+    border: none;
+    outline: none;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    background-color: #e50914;
+    border-radius: 4px;
+    padding: 16px;
+    margin: 24px 0 12px;
+    transition: all 0.1s ease;
+}
+.form button:hover{
+    background-color: #de1c25;
+}
+.form-help{
+    display: flex;
+    justify-content: space-between;
+    color: #8c8c8c;
+}
+.remember-me{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.remember-me input{
+    accent-color: #b3b3b3;
+    background-color: #737373;
+}
+.form-help a{
+    text-decoration: none;
+    color: #8c8c8c;
+}
+.form-help a:hover{
+    text-decoration: underline;
+}
+.form :where(p,a){
+    color: #8c8c8c;
+    font-size: 16px;
+    margin: 15px 0;
+}
+.sign-up{
+    text-decoration: none;
+    color: #fff;
+    margin-left: 5px;
+}
+.sign-up:hover{
+    text-decoration: underline;
+}
+small{
+    font-size: 14px;
+    color: #8c8c8c;
+}
+.Learn-more{
+    text-decoration: none;
+    color: #0071eb;
+    font-size: 12px;
+}
+.Learn-more:hover{
+    text-decoration: underline;
+}
+.footer{
+    width: 100%;
+    background-color: rgba(0,0,0,0.75);
+    position: absolute;
+    transform: translateY(-100%);
+}
+.site-footer{
+    margin: 0 260px;
+    padding: 30px 0 50px;
+}
+.site-footer a{
+    color: #737373;
+    text-decoration: none;
+}
+.site-footer a:hover{
+    text-decoration: underline;
+}
+.site-footer p{
+    color: #737373;
+    margin-bottom: 30px;
+}
+.footer-structure{
+    list-style: none;
+    box-sizing: border-box;
+    font-size: 13px;
+    max-width: 1000px;
+    display: block;
+    margin-bottom: 30px;
+}
+.footer-structure li{
+    margin-bottom: 15px;
+}
+.li-items{
+    display: grid;
+    grid-template-columns: repeat(4,auto);
+}
+.lang{
+    width: 100%;
+}
+.lang select{
+    background-color: #000;
+    color: #737373;
+    padding: 14px 33px;
+    border-radius: 4px;
+}

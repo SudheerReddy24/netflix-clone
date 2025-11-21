@@ -1,0 +1,349 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
+}
+html{
+    height: 100%;
+}
+body{
+    width: 100%;
+    height: 100%;
+    background: #000;
+}
+.container{
+    width: 100%;
+}
+header{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 10%;
+    min-height: 45px;
+}
+.lang-sign{
+    display: flex;
+    align-items: center;
+}
+.logo img{
+    width: 9.25rem;
+    height: 2.5rem;
+}
+.lang-sign select{
+    position: absolute;
+    right: 17%;
+    padding: 6px 30px;
+    margin-right: 5px;
+    font-family: sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    background: #000;
+    color: rgb(255,255,255);
+    border-radius: 4px;
+}
+.lang-sign select:checked {
+    outline: 1px solid rgb(255,255,255);
+    border: 3px ridge #000;
+}
+option{
+    background: rgb(255,255,255);
+}
+.lang-sign a{
+    text-decoration: none;
+    cursor: pointer;
+    background: #e50914;
+    color: rgb(255,255,255);
+    padding: 4px 16px;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 700;
+}
+.lang-sign a:hover{
+    background: #c1111a;
+}
+.container{
+    background-image: linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.75)),url(images/netflix-signup--background.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100vh;
+}
+.wrapper{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+}
+.form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 8px 32px;
+    height: 70vh;
+}
+.form h1{
+    font-size: 3rem;
+    font-weight: 900;
+    color: rgb(255,255,255);
+    text-align: center;
+    width: 1076px;
+}
+.form p{
+    color: rgb(255,255,255);
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-top: 16px;
+    width: 1076px;
+    text-align: center;
+}
+.form-control{
+    text-align: center;
+    box-sizing: border-box;
+    color: rgb(255,255,255);
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    width: 960px;
+    height: 120px;
+    max-width: 61.5rem;
+}
+form h3{
+    font-size: 1.25rem;
+    font-weight: 400;
+}
+.input-field{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 16px 167px 0;
+    width: 580px;
+    height: 58px;
+}
+.input-control input{
+    position: relative;
+    padding: 24px 16px 8px;
+    width: 337px;
+    height: 58px;
+    background: rgba(35,35,35,0.5);
+    border: 1px solid rgb(255,255,255);
+    font-size: 1rem;
+    font-weight: 400;
+    color: rgb(255,255,255);
+    border-radius: 4px;
+    transition: all 0.2s linear;
+}
+.input-control label{
+    position: absolute;
+    left: 31.2%;
+    transform: translateY(20px);
+    pointer-events: none;
+    font-size: 1rem;
+    transition: all 0.2s linear;
+}
+.input-control input:is(:focus,:valid){
+    background: rgba(35,35,35,0.5);
+}
+.input-control input:is(:focus,:valid) ~ label{
+    padding-top: 3px;
+    font-size: 0.75rem;
+    transform: translateY(-1%);
+    background: rgba(35,35,35,0.5);
+}
+.input-field button{
+    width: 161px;
+    height: 58px;
+    margin-left: 5px;
+    padding: 12px 24px;
+    margin-right: -40px;
+    font-size: 1rem;
+    font-weight: 600;
+    background: #e50914;
+    color: rgb(255,255,255);
+    border: none;
+    outline: none;
+    border-radius: 4px;
+    transition: all 0.1s cubic-bezier(0.215, 0.610, 0.355, 1);
+}
+.input-field button:hover{
+    background: #c1111a;
+}
+.features{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.line{
+    width: 100%;
+    height: 0.5rem;
+    background: rgb(35,35,35);
+}
+.row{
+    width: 100%;
+    height: 405px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 72px;
+    margin: 32px 0;
+}
+.feature-img img{
+    width: 530px;
+    height: 390px;
+}
+.col{
+    color: rgb(255,255,255);
+    width: 530px;
+    height: 168px;
+    margin-right: 200px;
+}
+.col h2{
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+.col p{
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+.faq{
+    text-align: center;
+    padding: 72px 0;
+    margin: 0 153px;
+}
+.faq h2{
+    font-size: 3rem;
+    font-weight: 900;
+    color: rgb(255,255,255);
+    margin-bottom: 20px;
+}
+.faq details{
+    margin-bottom: 10px;
+}
+.faq summary{
+    cursor: pointer;
+    position: relative;
+    width: 100%;
+    color: rgb(255,255,255);
+    background: rgb(35,35,35);
+    padding: 20px;
+    font-size: 25px;
+    font-weight: 500;
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+.faq summary::after{
+    content: '+';
+    font-size: 34px;
+    font-weight: 500;
+    position: absolute;
+    right: 20px;
+}
+.faq p{
+    margin-top: 2px;
+    color: rgb(255,255,255);
+    font-size: 1.5rem;
+    background: rgb(35,35,35);
+    text-align: justify;
+    padding: 24px;
+}
+.faq small{
+    color: rgb(255,255,255);
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+.faq-input-field{
+    margin-top: 15px;
+    color: rgb(255,255,255);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.faq-input-control input{
+    position: relative;
+    padding: 24px 16px 8px;
+    width: 337px;
+    height: 58px;
+    background: rgba(35,35,35,0.5);
+    border: 1px solid rgb(255,255,255);
+    font-size: 1rem;
+    font-weight: 400;
+    color: rgb(255,255,255);
+    border-radius: 4px;
+    transition: all 0.2s linear;
+}
+.faq-input-control input:is(:focus,:valid){
+    background: rgba(35,35,35,0.5);
+}
+.faq-input-control label{
+    font-size: 1rem;
+    position: absolute;
+    left: 35.88%;
+    pointer-events: none;
+    transform: translateY(18px);
+    transition: all 0.2s linear;
+}
+.faq-input-control input:is(:focus,:valid) ~ label{
+    font-size: 0.75rem;
+    transform: translateY(-1px);
+    padding-top: 5px;
+}
+.faq-input-field button{
+    width: 161px;
+    height: 58px;
+    margin-left: 5px;
+    padding: 12px 24px;
+    margin-right: -40px;
+    font-size: 1rem;
+    font-weight: 600;
+    background: #e50914;
+    color: rgb(255,255,255);
+    border: none;
+    outline: none;
+    border-radius: 4px;
+    transition: all 0.1s linear;
+}
+.faq-input-field button:hover{
+    background: #c1111a;
+}
+footer{
+    margin: 72px 106px;
+    padding: 0 48px;
+    color: rgba(255,255,255,0.7);
+    font-size: 1rem;
+    font-weight: 400;
+}
+footer p{
+    margin-bottom: 0.75rem;
+}
+footer a{
+    color: rgba(255,255,255,0.7);
+}
+footer ul{
+    list-style: none;
+    margin: 0.75rem 0;
+}
+footer ul{
+    display: grid;
+    grid-template-columns: repeat(4,auto);
+}
+footer li{
+    width: 250px;
+    margin: 0.75rem 0;
+}
+.footer-lang select{
+    padding: 6px 30px;
+    background: #000;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 400;
+    color: rgb(255,255,255);
+    margin-bottom: 20px;
+}
+.foot-bottom{
+    margin-bottom: 50px;
+}
